@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Status rezerwacji — Łowisko Szachty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="../index.html" class="nav-brand">
+    <img src="../images/logo.jpg" alt="Łowisko Szachty logo">
+    <div class="nav-brand-text">Łowisko Szachty<span>Łowisko karpiowe</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Start</a></li>
+    <li><a href="../o-nas.html">O nas</a></li>
+    <li><a href="../mapa-stanowisk.html">Mapa i rezerwacja</a></li>
+    <li><a href="../cennik.html">Cennik</a></li>
+    <li><a href="../galeria.html">Galeria</a></li>
+    <li><a href="../opinie.html">Opinie</a></li>
+    <li><a href="../regulamin.html">Regulamin</a></li>
+    <li><a href="../kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="../mapa-stanowisk.html" class="nav-cta">Wszystkie stanowiska</a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html" onclick="closeMenu()">Start</a>
+  <a href="../o-nas.html" onclick="closeMenu()">O nas</a>
+  <a href="../mapa-stanowisk.html" onclick="closeMenu()">Mapa i rezerwacja</a>
+  <a href="../cennik.html" onclick="closeMenu()">Cennik</a>
+  <a href="../galeria.html" onclick="closeMenu()">Galeria</a>
+  <a href="../opinie.html" onclick="closeMenu()">Opinie</a>
+  <a href="../regulamin.html" onclick="closeMenu()">Regulamin</a>
+  <a href="../kontakt.html" onclick="closeMenu()">Kontakt</a>
+  <a href="../mapa-stanowisk.html" class="cta-mobile" onclick="closeMenu()">Wszystkie stanowiska</a>
+</div>
+
+<section class="section" style="padding-top:10rem;text-align:center;min-height:80vh">
+  <div class="section-inner" style="max-width:600px">
+
+    <div id="loadingState">
+      <div class="status-icon-wrap pending">⏳</div>
+      <h1 class="section-title">Sprawdzamy status płatności...</h1>
+      <p class="section-lede" style="margin:0 auto">To może potrwać kilka sekund.</p>
+    </div>
+
+    <div id="successState" style="display:none">
+      <div class="status-icon-wrap success">✓</div>
+      <h1 class="section-title">Rezerwacja <em>potwierdzona!</em></h1>
+      <p class="section-lede" style="margin:0 auto">Twoja przedpłata została odebrana, a termin zarezerwowany. Do zobaczenia na łowisku!</p>
+      <div class="status-detail-box" id="successDetails"></div>
+      <a href="../mapa-stanowisk.html" class="btn btn-primary">Wróć do mapy stanowisk</a>
+    </div>
+
+    <div id="pendingState" style="display:none">
+      <div class="status-icon-wrap pending">⏳</div>
+      <h1 class="section-title">Płatność w <em>trakcie weryfikacji</em></h1>
+      <p class="section-lede" style="margin:0 auto">Twoja płatność jest jeszcze przetwarzana przez bank lub system płatności. Ta strona sprawdzi status automatycznie — możesz też odświeżyć ją za chwilę.</p>
+      <button onclick="checkStatus()" class="btn btn-outline-dark" style="margin-top:1.5rem">Sprawdź ponownie</button>
+    </div>
+
+    <div id="errorState" style="display:none">
+      <div class="status-icon-wrap error">✕</div>
+      <h1 class="section-title">Coś poszło <em>nie tak</em></h1>
+      <p class="section-lede" style="margin:0 auto" id="errorMessage">Nie udało się znaleźć tej rezerwacji lub płatność nie powiodła się.</p>
+      <a href="../mapa-stanowisk.html" class="btn btn-primary" style="margin-top:1.5rem">Wróć do mapy stanowisk</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">
+        <img src="../images/logo.jpg" alt="logo">
+        <span>Łowisko Szachty</span>
+      </div>
+      <p class="footer-desc">Łowisko komercyjne karpiowe w Poznaniu.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Kontakt</h5>
+      <ul>
+        <li><a href="tel:507503100">507 503 100</a></li>
+        <li><a href="mailto:kontakt@lowisko-szachty.pl">kontakt@lowisko-szachty.pl</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Łowisko Szachty · Głogowska 325, 60-004 Poznań</span>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+<script>
+function getTokenFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+  return params.get('token');
+}
+
+function formatDatePL(isoDate) {
+  const [y, m, d] = isoDate.split('-');
+  return `${d}.${m}.${y}`;
+}
+
+async function checkStatus() {
+  const token = getTokenFromUrl();
+  document.getElementById('loadingState').style.display = 'block';
+  document.getElementById('successState').style.display = 'none';
+  document.getElementById('pendingState').style.display = 'none';
+  document.getElementById('errorState').style.display = 'none';
+
+  if (!token) {
+    showError('Brak informacji o rezerwacji w adresie strony.');
+    return;
+  }
+
+  try {
+    const resp = await fetch(`../api/sprawdz-status.php?token=${token}`);
+    const data = await resp.json();
+
+    if (!resp.ok || data.error) {
+      showError(data.error || 'Nie znaleziono rezerwacji.');
+      return;
+    }
+
+    document.getElementById('loadingState').style.display = 'none';
+
+    if (data.status === 'potwierdzona') {
+      document.getElementById('successState').style.display = 'block';
+      document.getElementById('successDetails').innerHTML = `
+        <div class="sd-row"><span class="sd-label">Stanowisko</span><span class="sd-value">nr ${data.stanowisko_id}</span></div>
+        <div class="sd-row"><span class="sd-label">Termin</span><span class="sd-value">${formatDatePL(data.data_od)} – ${formatDatePL(data.data_do)}</span></div>
+        <div class="sd-row"><span class="sd-label">Rezerwacja na</span><span class="sd-value">${data.imie_nazwisko}</span></div>
+        <div class="sd-row"><span class="sd-label">Opłacona przedpłata</span><span class="sd-value">${data.kwota_przedplaty} zł</span></div>
+      `;
+    } else if (data.status === 'oczekujaca') {
+      document.getElementById('pendingState').style.display = 'block';
+      // Spróbuj sprawdzić ponownie automatycznie za 4 sekundy
+      setTimeout(checkStatus, 4000);
+    } else {
+      showError('Płatność nie została zrealizowana lub czas na jej dokończenie minął. Spróbuj zarezerwować termin ponownie.');
+    }
+
+  } catch (err) {
+    showError('Błąd połączenia z serwerem. Spróbuj odświeżyć stronę.');
+  }
+}
+
+function showError(msg) {
+  document.getElementById('loadingState').style.display = 'none';
+  document.getElementById('successState').style.display = 'none';
+  document.getElementById('pendingState').style.display = 'none';
+  document.getElementById('errorState').style.display = 'block';
+  document.getElementById('errorMessage').textContent = msg;
+}
+
+checkStatus();
+</script>
+</body>
+</html>

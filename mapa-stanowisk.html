@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa i rezerwacja stanowisk — Łowisko Szachty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="index.html" class="nav-brand">
+    <img src="images/logo.jpg" alt="Łowisko Szachty logo">
+    <div class="nav-brand-text">Łowisko Szachty<span>Łowisko karpiowe</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Start</a></li>
+    <li><a href="o-nas.html">O nas</a></li>
+    <li><a href="mapa-stanowisk.html" class="active">Mapa i rezerwacja</a></li>
+    <li><a href="cennik.html">Cennik</a></li>
+    <li><a href="galeria.html">Galeria</a></li>
+    <li><a href="opinie.html">Opinie</a></li>
+    <li><a href="regulamin.html">Regulamin</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="mapa-stanowisk.html" class="nav-cta">Zarezerwuj stanowisko</a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="closeMenu()">Start</a>
+  <a href="o-nas.html" onclick="closeMenu()">O nas</a>
+  <a href="mapa-stanowisk.html" onclick="closeMenu()">Mapa i rezerwacja</a>
+  <a href="cennik.html" onclick="closeMenu()">Cennik</a>
+  <a href="galeria.html" onclick="closeMenu()">Galeria</a>
+  <a href="opinie.html" onclick="closeMenu()">Opinie</a>
+  <a href="regulamin.html" onclick="closeMenu()">Regulamin</a>
+  <a href="kontakt.html" onclick="closeMenu()">Kontakt</a>
+  <a href="mapa-stanowisk.html" class="cta-mobile" onclick="closeMenu()">Zarezerwuj stanowisko</a>
+</div>
+
+<header class="page-header">
+  <p class="page-eyebrow">Rezerwacja online</p>
+  <h1 class="page-title">Mapa i wybór <em>stanowiska</em></h1>
+  <p class="page-sub">Kliknij numer stanowiska poniżej, aby sprawdzić dostępne terminy i zarezerwować swoje miejsce na łowisku.</p>
+  <p class="page-sub" style="margin-top:0.8rem;font-size:0.92rem;color:var(--gold-light)">⚠️ Rezerwacja online dostępna jest od zezwolenia dobowego (min. 2 doby). Zezwolenie dzienne (1 doba) — tylko telefonicznie: 507 503 100.</p>
+</header>
+
+<section class="section map-section">
+  <div class="section-inner">
+
+    <div class="map-frame reveal">
+      <img src="images/mapa.jpg" alt="Mapa stanowisk Łowiska Szachty z numeracją 1-20">
+    </div>
+
+    <div class="stand-grid-wrap reveal">
+      <div class="stand-grid-header">
+        <h3 style="font-family:var(--font-display);font-size:1.3rem;color:var(--forest-dark)">Wybierz stanowisko</h3>
+        <div class="stand-legend">
+          <span><span class="legend-dot avail"></span>Sprawdź dostępne terminy</span>
+        </div>
+      </div>
+
+      <div class="stand-grid">
+        <a href="stanowiska/stanowisko-1.html" class="stand-tile">1<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-2.html" class="stand-tile">2<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-3.html" class="stand-tile">3<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-4.html" class="stand-tile">4<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-5.html" class="stand-tile">5<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-6.html" class="stand-tile">6<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-7.html" class="stand-tile">7<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-8.html" class="stand-tile">8<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-9.html" class="stand-tile">9<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-10.html" class="stand-tile">10<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-11.html" class="stand-tile">11<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-12.html" class="stand-tile">12<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-13.html" class="stand-tile">13<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-14.html" class="stand-tile">14<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-15.html" class="stand-tile">15<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-16.html" class="stand-tile">16<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-17.html" class="stand-tile">17<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-18.html" class="stand-tile">18<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-19.html" class="stand-tile">19<span class="stand-dot"></span></a>
+        <a href="stanowiska/stanowisko-20.html" class="stand-tile">20<span class="stand-dot"></span></a>
+      </div>
+
+      <div class="amenities-note">
+        <strong>Legenda mapy:</strong> 🛒 Sklep / sprzedaż zezwoleń &nbsp;·&nbsp; ⚓ Slip do wodowania łódki &nbsp;·&nbsp; 💡 Punkt nauki &nbsp;·&nbsp; 🐴 Stajnia &nbsp;·&nbsp; 🐟 Wędzarnia &nbsp;·&nbsp; 🔥 Ognisko &nbsp;·&nbsp; 🚿 Prysznic i WC &nbsp;·&nbsp; 🍖 Wiata z grillem &nbsp;·&nbsp; 🎯 Strzelnica<br><br>
+        Strefy oznaczone na czerwono to obszary z zakazem wędkowania. Litera „C" oznacza najgłębsze punkty zbiornika, „Ż" — żółwie wyspy.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" style="background:var(--cream-dark)">
+  <div class="section-inner" style="max-width:820px;text-align:center">
+    <p class="eyebrow reveal">Jak zarezerwować</p>
+    <h2 class="section-title reveal">Proces <em>rezerwacji</em></h2>
+    <div class="rule reveal" style="margin:0 auto 2rem"></div>
+    <div class="gallery-grid reveal" style="grid-template-columns:repeat(3,1fr);margin-top:0">
+      <div style="background:var(--paper);border-radius:12px;padding:1.8rem;border:1px solid var(--border)">
+        <div style="font-family:var(--font-display);font-size:1.6rem;color:var(--gold);margin-bottom:0.6rem">01</div>
+        <div style="font-weight:700;margin-bottom:0.4rem">Wybierz stanowisko</div>
+        <div style="font-size:0.85rem;color:var(--muted)">Kliknij numer na mapie powyżej</div>
+      </div>
+      <div style="background:var(--paper);border-radius:12px;padding:1.8rem;border:1px solid var(--border)">
+        <div style="font-family:var(--font-display);font-size:1.6rem;color:var(--gold);margin-bottom:0.6rem">02</div>
+        <div style="font-weight:700;margin-bottom:0.4rem">Wybierz zakres dat</div>
+        <div style="font-size:0.85rem;color:var(--muted)">Zielone dni są wolne — kliknij dzień startowy i końcowy</div>
+      </div>
+      <div style="background:var(--paper);border-radius:12px;padding:1.8rem;border:1px solid var(--border)">
+        <div style="font-family:var(--font-display);font-size:1.6rem;color:var(--gold);margin-bottom:0.6rem">03</div>
+        <div style="font-weight:700;margin-bottom:0.4rem">Zapłać przedpłatę online</div>
+        <div style="font-size:0.85rem;color:var(--muted)">Bezpieczna płatność — termin jest od razu potwierdzony</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">
+        <img src="images/logo.jpg" alt="logo">
+        <span>Łowisko Szachty</span>
+      </div>
+      <p class="footer-desc">Łowisko komercyjne karpiowe w Poznaniu. Pełna infrastruktura, restrykcyjny regulamin chroniący ryby, miejsce dla wędkarzy, którzy wiedzą jak postępować z rybą.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Nawigacja</h5>
+      <ul>
+        <li><a href="o-nas.html">O nas</a></li>
+        <li><a href="mapa-stanowisk.html">Mapa i rezerwacja</a></li>
+        <li><a href="cennik.html">Cennik</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="opinie.html">Opinie</a></li>
+        <li><a href="regulamin.html">Regulamin</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Kontakt</h5>
+      <ul>
+        <li><a href="tel:507503100">507 503 100</a></li>
+        <li><a href="mailto:kontakt@lowisko-szachty.pl">kontakt@lowisko-szachty.pl</a></li>
+        <li><a href="https://www.facebook.com/LowiskoSzachty?locale=pl_PL" target="_blank">Facebook</a></li>
+        <li><a href="kontakt.html">Formularz kontaktowy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Łowisko Szachty · Głogowska 325, 60-004 Poznań</span>
+    <span>Gospodarz: Greenpoint Polska sp. z o.o. sp. k.</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

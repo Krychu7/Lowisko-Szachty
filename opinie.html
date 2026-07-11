@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Opinie — Łowisko Szachty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="index.html" class="nav-brand">
+    <img src="images/logo.jpg" alt="Łowisko Szachty logo">
+    <div class="nav-brand-text">Łowisko Szachty<span>Łowisko karpiowe</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Start</a></li>
+    <li><a href="o-nas.html">O nas</a></li>
+    <li><a href="mapa-stanowisk.html">Mapa i rezerwacja</a></li>
+    <li><a href="cennik.html">Cennik</a></li>
+    <li><a href="galeria.html">Galeria</a></li>
+    <li><a href="opinie.html" class="active">Opinie</a></li>
+    <li><a href="regulamin.html">Regulamin</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="mapa-stanowisk.html" class="nav-cta">Zarezerwuj stanowisko</a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="closeMenu()">Start</a>
+  <a href="o-nas.html" onclick="closeMenu()">O nas</a>
+  <a href="mapa-stanowisk.html" onclick="closeMenu()">Mapa i rezerwacja</a>
+  <a href="cennik.html" onclick="closeMenu()">Cennik</a>
+  <a href="galeria.html" onclick="closeMenu()">Galeria</a>
+  <a href="opinie.html" onclick="closeMenu()">Opinie</a>
+  <a href="regulamin.html" onclick="closeMenu()">Regulamin</a>
+  <a href="kontakt.html" onclick="closeMenu()">Kontakt</a>
+  <a href="mapa-stanowisk.html" class="cta-mobile" onclick="closeMenu()">Zarezerwuj stanowisko</a>
+</div>
+
+<header class="page-header">
+  <p class="page-eyebrow">Głos wędkarzy</p>
+  <h1 class="page-title">Opinie <em>gości</em></h1>
+  <p class="page-sub">Prawdziwe doświadczenia wędkarzy, którzy odwiedzili Łowisko Szachty.</p>
+</header>
+
+<section class="section reviews-section">
+  <div class="section-inner">
+
+    <div class="review-summary reveal">
+      <div><div class="review-score">4,3</div></div>
+      <div>
+        <div class="review-stars-big">★★★★★</div>
+        <div class="review-count">na podstawie 338 opinii w Google</div>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">„Bardzo fajna miejscówka na pomęczenie kija. Ok 20 stanowisk plus łódki. Pełna infrastruktura (WC, miejsce na grill, ławki, pomosty itp.). Dojazd autem pod stanowisko — bajka! W razie problemów sklep na miejscu jest bardzo dobrze wyposażony. Polecam."</p>
+        <div class="review-author">Przemek Śmigi · Lokalny Przewodnik · 669 opinii</div>
+      </div>
+      <div class="review-card reveal reveal-d1">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">„Łowisko z fajnymi rybami — warte odwiedzenia. Można wyciągnąć niezły okaz. Dostępne łódki, podbierak i mata zapewniane przez łowisko, prąd na każdym stanowisku, nowe toalety i prysznic. Z minusów: głośno od ulicy i dość wysoka cena."</p>
+        <div class="review-author">Eliza</div>
+      </div>
+      <div class="review-card reveal reveal-d2">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">„Super łowisko. Miła, pomocna, bezproblemowa obsługa. Dają super okazję powędkować z łódki za fajną cenę. Wielki plus za zasady panujące na łowisku — naprawdę znaleźć papierek czy butelkę na stanowisku jest ciężko."</p>
+        <div class="review-author">Konrad · 2 lata temu</div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">„Fajne, ciche miejsce dla wędkarzy. Tu można kupić też dobrą wędzoną rybkę."</p>
+        <div class="review-author">Sławek Maciejczuk</div>
+      </div>
+      <div class="review-card reveal reveal-d1">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">„Od wielu lat jedno z lepszych łowisk w Polsce. Kapitalne ryby (karpie w przedziale 17–25 kg). Komfortowe warunki, prąd na każdym stanowisku, śmietniki, toaleta, prysznice a nawet przyczepa kempingowa do wynajęcia. Restrykcyjny regulamin, ale wszystko dla ochrony ładnych ryb."</p>
+        <div class="review-author">Łukasz Potyrało</div>
+      </div>
+      <div class="review-card reveal reveal-d2">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">„Na wszystkich stanowiskach prąd, nowe pomosty, duży obszar do łowienia, bardzo równe łowisko. Na każdym stanowisku idzie dobrze połowić bardzo duże i waleczne ryby. Miejsce w centrum Poznania, a idzie odpocząć w ciszy."</p>
+        <div class="review-author">Marcin Łukaszewski</div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">„Miejsce które zaspokoi nie tylko doświadczonych wędkarzy, ale także osoby, które kochają przyrodę i konie. Można skorzystać z lekcji jazdy konnej — oczywiście po uprzednim umówieniu."</p>
+        <div class="review-author">Agatha Kgk</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section contact-section" style="text-align:center">
+  <div class="section-inner">
+    <p class="eyebrow reveal">Przekonaj się sam</p>
+    <h2 class="section-title reveal">Zarezerwuj swoje <em>stanowisko</em></h2>
+    <div class="hero-actions" style="justify-content:center;margin-top:1.8rem">
+      <a href="mapa-stanowisk.html" class="btn btn-primary">🗺️ Mapa i rezerwacja</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">
+        <img src="images/logo.jpg" alt="logo">
+        <span>Łowisko Szachty</span>
+      </div>
+      <p class="footer-desc">Łowisko komercyjne karpiowe w Poznaniu. Pełna infrastruktura, restrykcyjny regulamin chroniący ryby, miejsce dla wędkarzy, którzy wiedzą jak postępować z rybą.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Nawigacja</h5>
+      <ul>
+        <li><a href="o-nas.html">O nas</a></li>
+        <li><a href="mapa-stanowisk.html">Mapa i rezerwacja</a></li>
+        <li><a href="cennik.html">Cennik</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="opinie.html">Opinie</a></li>
+        <li><a href="regulamin.html">Regulamin</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Kontakt</h5>
+      <ul>
+        <li><a href="tel:507503100">507 503 100</a></li>
+        <li><a href="mailto:kontakt@lowisko-szachty.pl">kontakt@lowisko-szachty.pl</a></li>
+        <li><a href="https://www.facebook.com/LowiskoSzachty?locale=pl_PL" target="_blank">Facebook</a></li>
+        <li><a href="kontakt.html">Formularz kontaktowy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Łowisko Szachty · Głogowska 325, 60-004 Poznań</span>
+    <span>Gospodarz: Greenpoint Polska sp. z o.o. sp. k.</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

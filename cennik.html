@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cennik — Łowisko Szachty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="index.html" class="nav-brand">
+    <img src="images/logo.jpg" alt="Łowisko Szachty logo">
+    <div class="nav-brand-text">Łowisko Szachty<span>Łowisko karpiowe</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Start</a></li>
+    <li><a href="o-nas.html">O nas</a></li>
+    <li><a href="mapa-stanowisk.html">Mapa i rezerwacja</a></li>
+    <li><a href="cennik.html" class="active">Cennik</a></li>
+    <li><a href="galeria.html">Galeria</a></li>
+    <li><a href="opinie.html">Opinie</a></li>
+    <li><a href="regulamin.html">Regulamin</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+  <a href="mapa-stanowisk.html" class="nav-cta">Zarezerwuj stanowisko</a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="closeMenu()">Start</a>
+  <a href="o-nas.html" onclick="closeMenu()">O nas</a>
+  <a href="mapa-stanowisk.html" onclick="closeMenu()">Mapa i rezerwacja</a>
+  <a href="cennik.html" onclick="closeMenu()">Cennik</a>
+  <a href="galeria.html" onclick="closeMenu()">Galeria</a>
+  <a href="opinie.html" onclick="closeMenu()">Opinie</a>
+  <a href="regulamin.html" onclick="closeMenu()">Regulamin</a>
+  <a href="kontakt.html" onclick="closeMenu()">Kontakt</a>
+  <a href="mapa-stanowisk.html" class="cta-mobile" onclick="closeMenu()">Zarezerwuj stanowisko</a>
+</div>
+
+<header class="page-header">
+  <p class="page-eyebrow">Opłaty za połów</p>
+  <h1 class="page-title">Cennik <em>Łowiska</em></h1>
+  <p class="page-sub">Aktualny cennik opłat za zezwolenia wędkarskie. Pełny cennik dostępny jest również u opiekuna łowiska na miejscu.</p>
+</header>
+
+<section class="section pricing-section">
+  <div class="section-inner">
+    <p class="eyebrow reveal">Pełny cennik usług</p>
+    <h2 class="section-title reveal">Cennik <em>Łowiska</em></h2>
+    <div class="rule reveal"></div>
+
+    <div class="rules-warning reveal" style="margin-top:1.5rem;background:#fdf3d8;border-left-color:#b8860b;color:#6b5210">
+      <strong>Zezwolenia dzienne — tylko telefonicznie</strong>
+      Wędkowanie dzienne (1 doba) można wykupić wyłącznie telefonicznie pod numerem <a href="tel:507503100" style="color:#6b5210;font-weight:700">507 503 100</a>. Rezerwacja online dostępna jest od zezwolenia <strong>dobowego</strong> (minimum 2 doby) — sprawdź dostępne terminy na <a href="mapa-stanowisk.html" style="color:#6b5210;font-weight:700">mapie stanowisk</a>.
+    </div>
+
+    <div class="reveal" style="background:var(--paper);border-radius:14px;padding:0.5rem 2rem;margin-top:1rem;border:1px solid var(--border);overflow-x:auto">
+      <table class="damage-table" style="min-width:560px">
+        <thead><tr><th>Usługa / produkt</th><th>Cena</th></tr></thead>
+        <tbody>
+          <tr>
+            <td style="font-weight:700;color:var(--forest-dark)">Wędkowanie dzienne <sup>1</sup></td>
+            <td style="text-align:right;font-weight:400;color:var(--ink);font-family:var(--font-body)">
+              50,00 zł – za 1 wędkę spławikową lub klasyczny Feeder<br>
+              80,00 zł – za 2 wędki spławikowe lub klasyczny Feeder<br>
+              40,00 zł – za każdą kolejną wędkę spławikową lub klasyczny Feeder<br>
+              70,00 zł – za każdą wędkę gruntową Method Feeder z zestawem włosowym<br>
+              40,00 zł – za każdą wędkę spinningową z brzegu <sup>2</sup><br>
+              70,00 zł – za każdą wędkę spinningową na łodzi <sup>2</sup>
+            </td>
+          </tr>
+          <tr>
+            <td style="font-weight:700;color:var(--forest-dark)">Wędkowanie dobowe <sup>3</sup></td>
+            <td style="text-align:right;font-weight:400;color:var(--ink);font-family:var(--font-body)">
+              125 zł/doba – zezwolenie na 3 wędki gruntowe, gdy co najmniej dwa na stanowisku<br>
+              160 zł/doba – zezwolenie na 3 wędki gruntowe, gdy jedno na stanowisku <sup>4</sup>
+            </td>
+          </tr>
+          <tr><td>Osoba towarzysząca bez prawa wędkowania</td><td>30 zł/dzień lub doba<br>Dzieci do lat 12 – bez opłaty</td></tr>
+          <tr><td>Dzieci do lat 12</td><td>bez opłaty, po zgłoszeniu u opiekuna łowiska</td></tr>
+          <tr><td>Ryczałt za zużycie prądu<br><span style="font-size:0.78rem;color:var(--muted);font-weight:400">(opłata obowiązkowa; moc w gniazdku 3600 W)</span></td><td>20 zł/doba/od każdego punktu (np. namiot, kemping)</td></tr>
+          <tr><td>Wynajęcie silnika elektrycznego HasWing Osapian 40 lbs</td><td>40 zł/doba</td></tr>
+          <tr><td>Wynajęcie akumulatora żelowego min. 80 Ah</td><td>40 zł/doba</td></tr>
+          <tr><td>Wynajęcie echosondy Garmin Striker 4 Plus</td><td>40 zł/doba</td></tr>
+          <tr><td>Wynajęcie łódki RC La Boat Barracuda</td><td>85 zł/doba</td></tr>
+          <tr><td>Wynajęcie tyczki do badania dna Anaconda Ground Stick</td><td>10 zł/doba</td></tr>
+          <tr><td>Wynajęcie kempingu 2-3 os.</td><td>120 zł/doba<br><span style="font-size:0.78rem;color:var(--muted);font-weight:400">firma zewnętrzna</span></td></tr>
+          <tr><td>Usługa szkolenia <sup>5</sup></td><td>60 zł/godzinę</td></tr>
+          <tr><td>Spreparowana kukurydza <sup>6</sup></td><td>7,00 zł/kg (luzem)</td></tr>
+          <tr><td>Spreparowana konopia <sup>6</sup></td><td>20,00 zł/kg (paczka)</td></tr>
+          <tr><td>Spreparowany orzech tygrysi 8-12mm <sup>6</sup></td><td>22,00 zł/kg (luzem)</td></tr>
+          <tr><td>Ryba (każdy gatunek) <sup>7</sup></td><td style="color:var(--reserved) !important">1000 zł/kg</td></tr>
+          <tr><td>Opłata manipulacyjna</td><td style="font-family:var(--font-body);font-weight:400;color:var(--muted)">Zgodnie z Regulaminem</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="amenities-note reveal" style="margin-top:1.5rem;background:var(--cream-dark);padding:1.6rem 2rem;border-radius:12px;font-size:0.82rem">
+      <sup>1</sup> Wędkowanie na wprost przydzielonego stanowiska, do 20 m od brzegu. &nbsp;
+      <sup>2</sup> Zgodnie z wyznaczonymi strefami na mapie łowiska. &nbsp;
+      <sup>3</sup> Rezerwacja zgodnie z oznaczonymi strefami na mapie, z przydzielonego stanowiska. &nbsp;
+      <sup>4</sup> Stawka wyższa, gdy tylko jedna wędka pozostaje bezpośrednio na stanowisku. &nbsp;
+      <sup>5</sup> Szkolenie z wędkowania i bezpiecznej obsługi ryby — do uzgodnienia z opiekunem łowiska. &nbsp;
+      <sup>6</sup> Zgodnie z regulaminem, zakazane jest stosowanie własnej kukurydzy, konopi i orzecha tygrysiego — łowisko gwarantuje prawidłowo spreparowane ziarna własnej produkcji. &nbsp;
+      <sup>7</sup> Obowiązuje BEZWZGLĘDNY zakaz zabierania ryb — opłata stanowi sankcję, nie cenę zakupu, i nie wyklucza dochodzenia odszkodowania na zasadach ogólnych.
+    </div>
+
+    <div class="reveal" style="margin-top:2rem;text-align:center">
+      <a href="mapa-stanowisk.html" class="btn btn-primary">🗺️ Przejdź do rezerwacji online</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--cream-dark)">
+  <div class="section-inner">
+    <p class="eyebrow reveal">Cennik uszkodzeń sprzętu</p>
+    <h2 class="section-title reveal">Wypożyczony <em>sprzęt</em></h2>
+    <p class="section-lede reveal">Sprzęt wypożyczony na łowisku należy sprawdzić przy odbiorze. W przypadku uszkodzenia, które nie zostało wcześniej zgłoszone, obowiązują następujące ceny rekompensaty:</p>
+    <div class="reveal" style="background:var(--paper);border-radius:14px;padding:1rem 2rem;margin-top:2rem;border:1px solid var(--border)">
+      <table class="damage-table">
+        <thead><tr><th>Sprzęt</th><th>Cena rekompensaty</th></tr></thead>
+        <tbody>
+          <tr><td>Podbierak</td><td>220 zł</td></tr>
+          <tr><td>Worek do ważenia</td><td>210 zł</td></tr>
+          <tr><td>Kołyska</td><td>400 zł</td></tr>
+          <tr><td>Mata z bokami</td><td>150 zł</td></tr>
+          <tr><td>Worek do przechowywania ryb</td><td>50 zł</td></tr>
+          <tr><td>Waga</td><td>140 zł</td></tr>
+          <tr><td>Silnik elektryczny</td><td>900 zł</td></tr>
+          <tr><td>Akumulator żelowy</td><td>900 zł</td></tr>
+          <tr><td>Echosonda z osprzętem</td><td>1 100 zł</td></tr>
+          <tr><td>Kamera podwodna z osprzętem</td><td>2 000 zł</td></tr>
+          <tr><td>Tyczka do badania dna</td><td>200 zł</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--paper)">
+  <div class="section-inner">
+    <p class="eyebrow reveal">Opłaty manipulacyjne</p>
+    <h2 class="section-title reveal">Ważne <em>zasady</em></h2>
+    <div class="rules-warning reveal" style="margin-top:1.5rem">
+      <strong>Pamiętaj</strong>
+      Nieuzasadniony przejazd — 100 zł &nbsp;·&nbsp; Wyjazd po godzinach (20:00–8:00) — 100 zł &nbsp;·&nbsp; Bezprawne wejście/wjazd bez zgody — 300 zł &nbsp;·&nbsp; Niezgłoszone zezwolenie — 300 zł/wędka &nbsp;·&nbsp; Pozostawienie śmieci — 100 zł &nbsp;·&nbsp; Zabranie ryby — 1000 zł/kg (BEZWZGLĘDNY ZAKAZ)
+    </div>
+    <div style="margin-top:1.5rem" class="reveal">
+      <a href="regulamin.html" class="btn btn-outline-dark">Zobacz pełny regulamin →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">
+        <img src="images/logo.jpg" alt="logo">
+        <span>Łowisko Szachty</span>
+      </div>
+      <p class="footer-desc">Łowisko komercyjne karpiowe w Poznaniu. Pełna infrastruktura, restrykcyjny regulamin chroniący ryby, miejsce dla wędkarzy, którzy wiedzą jak postępować z rybą.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Nawigacja</h5>
+      <ul>
+        <li><a href="o-nas.html">O nas</a></li>
+        <li><a href="mapa-stanowisk.html">Mapa i rezerwacja</a></li>
+        <li><a href="cennik.html">Cennik</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="opinie.html">Opinie</a></li>
+        <li><a href="regulamin.html">Regulamin</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Kontakt</h5>
+      <ul>
+        <li><a href="tel:507503100">507 503 100</a></li>
+        <li><a href="mailto:kontakt@lowisko-szachty.pl">kontakt@lowisko-szachty.pl</a></li>
+        <li><a href="https://www.facebook.com/LowiskoSzachty?locale=pl_PL" target="_blank">Facebook</a></li>
+        <li><a href="kontakt.html">Formularz kontaktowy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Łowisko Szachty · Głogowska 325, 60-004 Poznań</span>
+    <span>Gospodarz: Greenpoint Polska sp. z o.o. sp. k.</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
